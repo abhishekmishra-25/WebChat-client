@@ -5,7 +5,7 @@ import { useAuth } from "./AuthContext.jsx";
 const SocketContext = createContext(null);
 
 const SOCKET_URL =
-  import.meta.env.VITE_SOCKET_URL || "http://localhost:5000";
+  import.meta.env.VITE_SOCKET_URL || "https://webchat-backend-ek2m.onrender.com/";
 
 export const SocketProvider = ({ children }) => {
   const { user } = useAuth();
