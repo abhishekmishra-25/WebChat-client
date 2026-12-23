@@ -5,6 +5,10 @@ const api = axios.create({
   withCredentials: true,
 });
 
+import api from "./lib/axios";
+
+const response = await api.get("/api/messages");
+
 api.interceptors.request.use((config) => {
   const token = localStorage.getItem("webchat_token");
   if (token) {
